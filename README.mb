@@ -1,0 +1,14 @@
+Сервис для поиска N-ого минимального числа в Excel файлах
+
+Требования
+Java: 17 или выше
+Maven: 3.6 или выше
+
+Выполните сборку проекта:
+mvn clean package
+
+Запуск собранного JAR файла:
+java -jar target/nmin-service-1.0.0.jar
+
+Доступ к Swagger UI:
+http://localhost:8080/swagger-ui.html
