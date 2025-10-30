@@ -8,7 +8,7 @@ Maven: 3.6 или выше
 mvn clean package
 
 Запуск собранного JAR файла:
-java -jar target/nmin-service-1.0.0.jar
+java -jar target/XMLMin-0.0.1-SNAPSHOT
 
 Доступ к Swagger UI:
 http://localhost:8080/swagger-ui.html
