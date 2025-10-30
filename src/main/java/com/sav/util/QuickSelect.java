@@ -1,4 +1,4 @@
-package com.example.XMLMin.Util;
+package com.sav.util;
 
 import org.springframework.stereotype.Component;
 

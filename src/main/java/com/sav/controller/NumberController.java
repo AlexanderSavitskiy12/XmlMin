@@ -1,7 +1,7 @@
-package com.example.XMLMin.controller;
+package com.sav.controller;
 
-import com.example.XMLMin.Service.NumberService;
-import com.example.XMLMin.dto.NumberDto;
+import com.sav.service.NumberService;
+import com.sav.dto.NumberDto;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.media.Content;
 import io.swagger.v3.oas.annotations.media.Schema;

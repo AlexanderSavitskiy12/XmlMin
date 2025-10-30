@@ -1,7 +1,7 @@
-package com.example.XMLMin.Service;
+package com.sav.service;
 
-import com.example.XMLMin.Util.QuickSelect;
-import com.example.XMLMin.XmlUtil.XmlHandler;
+import com.sav.util.QuickSelect;
+import com.sav.xmlUtil.XmlHandler;
 import org.springframework.stereotype.Service;
 
 import java.io.IOException;

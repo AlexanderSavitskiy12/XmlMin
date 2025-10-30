@@ -1,4 +1,4 @@
-package com.example.XMLMin.dto;
+package com.sav.dto;
 
 import io.swagger.v3.oas.annotations.media.Schema;
 

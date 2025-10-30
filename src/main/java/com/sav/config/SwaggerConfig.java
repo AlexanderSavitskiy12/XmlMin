@@ -1,4 +1,4 @@
-package com.example.XMLMin.Config;
+package com.sav.config;
 
 import io.swagger.v3.oas.models.info.Info;
 import io.swagger.v3.oas.models.OpenAPI;
